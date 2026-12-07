@@ -17,10 +17,12 @@ const games = upcoming.filter(m => m.md === md).map(m => { const c = { ...m }; d
 const picks = dayPicks(games);
 let n = 0;
 games.forEach(m => {
-  const re = new RegExp('(\\\\{ md: ' + md + ', h: "' + m.h + '", a: "' + m.a + '"(?!, hs:)[^\\\\n]*?)(, bet: \\\\[[^\\\\]]*\\\\])?( \\\\},?)$', "m");
+  // the saved pick can sit anywhere in the line (fetch_odds.py appends fields
+  // after it), so drop it wherever it is, then add the new one at the end
+  const re = new RegExp('(\\\\{ md: ' + md + ', h: "' + m.h + '", a: "' + m.a + '"(?!, hs:)[^\\\\n]*?)( \\\\},?)$', "m");
   if (!re.test(src)) throw new Error("fixture line not found: " + m.h + " - " + m.a);
   const p = picks.get(oddsKey(m));
-  src = src.replace(re, (all, body, oldBet, end) => body + (p ? ', bet: [' + p.i + ', ' + p.odds.toFixed(2) + ', "' + p.tier + '"]' : "") + end);
+  src = src.replace(re, (all, body, end) => body.replace(/, bet: \\[[^\\]]*\\]/g, "") + (p ? ', bet: [' + p.i + ', ' + p.odds.toFixed(2) + ', "' + p.tier + '"]' : "") + end);
   if (p) { n++; console.log("  " + dayOf(m).padEnd(11) + (p.tier === "value" ? "★ " : "◆ ") + outcomeName(m, p.i) + " @ " + p.odds.toFixed(2) + " (" + (p.ev >= 0 ? "+" : "") + (p.ev * 100).toFixed(0) + "%)  " + m.h + " - " + m.a); }
 });
 fs.writeFileSync(file, src);
