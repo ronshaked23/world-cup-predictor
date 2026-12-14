@@ -7,7 +7,7 @@
 // current — every rating recomputes.
 // ---------------------------------------------------------------------------
 
-const SNAPSHOT_DATE = "December 7, 2026";
+const SNAPSHOT_DATE = "December 14, 2026";
 
 // Playstyle categories (same rock-paper-scissors system as the World Cup site)
 const STYLES = {
@@ -457,24 +457,24 @@ const MATCHES = [
   { md: 5, h: "PSG", a: "Roma", hs: 2, as: 2, pred: [3, 1], odds: [1.35, 4.90, 6.20], oddsDate: "Nov 23" },
   { md: 5, h: "Sporting CP", a: "Man United", hs: 2, as: 2, pred: [2, 1], predNews: [2, 1], odds: [2.35, 3.45, 2.50], oddsDate: "Nov 23", bet: [0, 2.35, "value"] },
   // Matchday 6
-  { md: 6, h: "Viking", a: "Feyenoord", day: "Tue Dec 8", pred: [1, 2], predNews: [1, 2], odds: [2.30, 3.65, 2.45], oddsDate: "Dec 7", bet: [2, 2.45, "value"] },
-  { md: 6, h: "Villarreal", a: "Sabah", day: "Tue Dec 8", pred: [3, 0], odds: [1.15, 6.80, 10.50], oddsDate: "Dec 7" },
-  { md: 6, h: "AEK Athens", a: "Galatasaray", day: "Tue Dec 8", pred: [2, 1], predNews: [2, 1], odds: [2.45, 3.45, 2.45], oddsDate: "Dec 7", bet: [0, 2.45, "value"] },
-  { md: 6, h: "Roma", a: "Sporting CP", day: "Tue Dec 8", pred: [2, 1], odds: [1.45, 4.40, 5.40], oddsDate: "Dec 7" },
-  { md: 6, h: "Aston Villa", a: "PSG", day: "Tue Dec 8", pred: [1, 2], odds: [3.35, 3.75, 1.85], oddsDate: "Dec 7" },
-  { md: 6, h: "Barcelona", a: "Man City", day: "Tue Dec 8", pred: [3, 1], predNews: [3, 1], odds: [1.90, 4.10, 2.95], oddsDate: "Dec 7" },
-  { md: 6, h: "Bayern", a: "Slavia Praha", day: "Tue Dec 8", pred: [3, 0], odds: [1.10, 8.00, 13.00], oddsDate: "Dec 7" },
-  { md: 6, h: "Man United", a: "RB Leipzig", day: "Tue Dec 8", pred: [3, 1], predNews: [2, 1], odds: [1.95, 3.85, 2.95], oddsDate: "Dec 7", bet: [0, 1.95, "value"] },
-  { md: 6, h: "Napoli", a: "Club Brugge", day: "Tue Dec 8", pred: [2, 1], odds: [1.70, 3.90, 3.80], oddsDate: "Dec 7" },
-  { md: 6, h: "Real Betis", a: "Como", day: "Wed Dec 9", pred: [2, 1], odds: [2.55, 3.60, 2.30], oddsDate: "Dec 7", bet: [0, 2.55, "value"] },
-  { md: 6, h: "Slovan Bratislava", a: "Shakhtar", day: "Wed Dec 9", pred: [1, 2], odds: [4.50, 3.85, 1.60], oddsDate: "Dec 7" },
-  { md: 6, h: "Arsenal", a: "Real Madrid", day: "Wed Dec 9", pred: [2, 1], odds: [2.15, 3.70, 2.70], oddsDate: "Dec 7", bet: [0, 2.15, "value"] },
-  { md: 6, h: "Dortmund", a: "Inter", day: "Wed Dec 9", pred: [2, 1], odds: [2.35, 3.60, 2.45], oddsDate: "Dec 7", bet: [0, 2.35, "value"] },
-  { md: 6, h: "LASK", a: "Fenerbahce", day: "Wed Dec 9", pred: [1, 2], odds: [2.65, 3.45, 2.25], oddsDate: "Dec 7" },
-  { md: 6, h: "Liverpool", a: "Porto", day: "Wed Dec 9", pred: [3, 1], odds: [1.45, 4.40, 5.40], oddsDate: "Dec 7" },
-  { md: 6, h: "PSV", a: "Atletico Madrid", day: "Wed Dec 9", pred: [2, 1], odds: [3.20, 3.75, 1.90], oddsDate: "Dec 7", bet: [0, 3.20, "value"] },
-  { md: 6, h: "Lens", a: "Bodo/Glimt", day: "Wed Dec 9", pred: [2, 1], predNews: [2, 1], odds: [2.25, 3.65, 2.55], oddsDate: "Dec 7", bet: [0, 2.25, "value"] },
-  { md: 6, h: "Stuttgart", a: "Lille", day: "Wed Dec 9", pred: [2, 1], odds: [1.75, 3.80, 3.65], oddsDate: "Dec 7" },
+  { md: 6, h: "Viking", a: "Feyenoord", hs: 3, as: 2, pred: [1, 2], predNews: [1, 2], odds: [2.30, 3.65, 2.45], oddsDate: "Dec 7", bet: [2, 2.45, "value"] },
+  { md: 6, h: "Villarreal", a: "Sabah", hs: 4, as: 2, pred: [3, 0], odds: [1.15, 6.80, 10.50], oddsDate: "Dec 7" },
+  { md: 6, h: "AEK Athens", a: "Galatasaray", hs: 3, as: 3, pred: [2, 1], predNews: [2, 1], odds: [2.45, 3.45, 2.45], oddsDate: "Dec 7", bet: [0, 2.45, "value"] },
+  { md: 6, h: "Roma", a: "Sporting CP", hs: 0, as: 0, pred: [2, 1], odds: [1.45, 4.40, 5.40], oddsDate: "Dec 7" },
+  { md: 6, h: "Aston Villa", a: "PSG", hs: 1, as: 1, pred: [1, 2], odds: [3.35, 3.75, 1.85], oddsDate: "Dec 7" },
+  { md: 6, h: "Barcelona", a: "Man City", hs: 2, as: 1, pred: [3, 1], predNews: [3, 1], odds: [1.90, 4.10, 2.95], oddsDate: "Dec 7" },
+  { md: 6, h: "Bayern", a: "Slavia Praha", hs: 3, as: 5, pred: [3, 0], odds: [1.10, 8.00, 13.00], oddsDate: "Dec 7" },
+  { md: 6, h: "Man United", a: "RB Leipzig", hs: 1, as: 1, pred: [3, 1], predNews: [2, 1], odds: [1.95, 3.85, 2.95], oddsDate: "Dec 7", bet: [0, 1.95, "value"] },
+  { md: 6, h: "Napoli", a: "Club Brugge", hs: 2, as: 1, pred: [2, 1], odds: [1.70, 3.90, 3.80], oddsDate: "Dec 7" },
+  { md: 6, h: "Real Betis", a: "Como", hs: 0, as: 0, pred: [2, 1], odds: [2.55, 3.60, 2.30], oddsDate: "Dec 7", bet: [0, 2.55, "value"] },
+  { md: 6, h: "Slovan Bratislava", a: "Shakhtar", hs: 0, as: 3, pred: [1, 2], odds: [4.50, 3.85, 1.60], oddsDate: "Dec 7" },
+  { md: 6, h: "Arsenal", a: "Real Madrid", hs: 2, as: 4, pred: [2, 1], odds: [2.15, 3.70, 2.70], oddsDate: "Dec 7", bet: [0, 2.15, "value"] },
+  { md: 6, h: "Dortmund", a: "Inter", hs: 2, as: 1, pred: [2, 1], odds: [2.35, 3.60, 2.45], oddsDate: "Dec 7", bet: [0, 2.35, "value"] },
+  { md: 6, h: "LASK", a: "Fenerbahce", hs: 2, as: 2, pred: [1, 2], odds: [2.65, 3.45, 2.25], oddsDate: "Dec 7" },
+  { md: 6, h: "Liverpool", a: "Porto", hs: 1, as: 2, pred: [3, 1], odds: [1.45, 4.40, 5.40], oddsDate: "Dec 7" },
+  { md: 6, h: "PSV", a: "Atletico Madrid", hs: 1, as: 1, pred: [2, 1], odds: [3.20, 3.75, 1.90], oddsDate: "Dec 7", bet: [0, 3.20, "value"] },
+  { md: 6, h: "Lens", a: "Bodo/Glimt", hs: 4, as: 0, pred: [2, 1], predNews: [2, 1], odds: [2.25, 3.65, 2.55], oddsDate: "Dec 7", bet: [0, 2.25, "value"] },
+  { md: 6, h: "Stuttgart", a: "Lille", hs: 0, as: 1, pred: [2, 1], odds: [1.75, 3.80, 3.65], oddsDate: "Dec 7" },
   // Matchday 7
   { md: 7, h: "Bodo/Glimt", a: "Atletico Madrid", day: "Tue Jan 19" },
   { md: 7, h: "Galatasaray", a: "Feyenoord", day: "Tue Jan 19" },
